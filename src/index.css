@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", system-ui, -apple-system, sans-serif;
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+
+  --color-bg: #fef2e4;
+  --color-surface: #fffbf6;
+  --color-panel: #ffffff;
+  --color-border: #fec6a0;
+  --color-primary: #e27936;
+  --color-primary-dark: #c96524;
+  --color-primary-foreground: #fffbf5;
+  --color-secondary: #faac84;
+  --color-secondary-dark: #c45f24;
+  --color-accent: #f6aea0;
+  --color-accent-dark: #c96a5c;
+  --color-guessed: #e879a9;
+  --color-guessed-muted: rgb(232 121 169 / 0.18);
+  --color-drawer-word: #3a1f15;
+  --color-text: #512d1e;
+  --color-muted: #8a5e4a;
+  --color-danger: #d64545;
+  --color-danger-muted: rgb(214 69 69 / 0.1);
+  --color-overlay: rgb(81 45 30 / 0.38);
+  --color-bg-gradient:
+    radial-gradient(ellipse 90% 55% at 50% -8%, rgb(250 172 132 / 0.45), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 100% 90%, rgb(246 174 160 / 0.35), transparent 50%),
+    radial-gradient(ellipse 40% 35% at 0% 75%, rgb(254 198 160 / 0.3), transparent 45%);
+  --shadow-panel: 0 4px 24px rgb(226 121 54 / 0.12), 0 1px 3px rgb(81 45 30 / 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  background-image: var(--color-bg-gradient);
+  background-attachment: fixed;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
+}
